@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Counterexample to the Far-Hub Conjecture (Graffiti.pc Conjecture 352)</title>
+<desc>An 18-vertex tree. Seven teal vertices form a total dominating set, but the conjecture claims at least 8 are needed.</desc>
+<rect x="0" y="0" width="680" height="300" rx="12" fill="#ffffff"/>
+<rect x="44" y="100" width="256" height="40" rx="8" fill="none" stroke="#888780" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="358" y="100" width="214" height="40" rx="8" fill="none" stroke="#888780" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="66" y1="62" x2="547" y2="62" stroke="#BA7517" stroke-width="1.5"/>
+<path d="M72 57 L64 62 L72 67 M541 57 L549 62 L541 67" fill="none" stroke="#BA7517" stroke-width="1.5"/>
+<text x="306" y="48" font-size="13" fill="#633806" text-anchor="middle">11 steps from the hub (vertex 5) to vertex 15</text>
+<g stroke="#5F5E5A" stroke-width="1">
+<line x1="72" y1="120" x2="93" y2="120"/><line x1="117" y1="120" x2="138" y2="120"/><line x1="162" y1="120" x2="183" y2="120"/><line x1="207" y1="120" x2="228" y2="120"/><line x1="252" y1="120" x2="273" y2="120"/><line x1="297" y1="120" x2="318" y2="120"/><line x1="342" y1="120" x2="363" y2="120"/><line x1="387" y1="120" x2="408" y2="120"/><line x1="432" y1="120" x2="453" y2="120"/><line x1="477" y1="120" x2="498" y2="120"/><line x1="522" y1="120" x2="543" y2="120"/>
+<line x1="285" y1="132" x2="285" y2="178"/><line x1="330" y1="132" x2="330" y2="178"/><line x1="375" y1="132" x2="375" y2="178"/>
+<line x1="565" y1="113" x2="605" y2="87"/><line x1="567" y1="120" x2="613" y2="120"/><line x1="565" y1="127" x2="605" y2="153"/>
+</g>
+<circle cx="555" cy="120" r="17" fill="none" stroke="#BA7517" stroke-width="1.5"/>
+<g font-size="12" text-anchor="middle" dominant-baseline="central">
+<g fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.8"><circle cx="60" cy="120" r="12"/><circle cx="195" cy="120" r="12"/><circle cx="240" cy="120" r="12"/><circle cx="420" cy="120" r="12"/><circle cx="465" cy="120" r="12"/><circle cx="285" cy="190" r="12"/><circle cx="330" cy="190" r="12"/><circle cx="375" cy="190" r="12"/><circle cx="615" cy="80" r="12"/><circle cx="625" cy="120" r="12"/><circle cx="615" cy="160" r="12"/></g>
+<g fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.8"><circle cx="105" cy="120" r="12"/><circle cx="150" cy="120" r="12"/><circle cx="285" cy="120" r="12"/><circle cx="330" cy="120" r="12"/><circle cx="375" cy="120" r="12"/><circle cx="510" cy="120" r="12"/><circle cx="555" cy="120" r="12"/></g>
+<g fill="#444441"><text x="60" y="120">15</text><text x="195" y="120">12</text><text x="240" y="120">11</text><text x="420" y="120">2</text><text x="465" y="120">3</text><text x="285" y="190">16</text><text x="330" y="190">17</text><text x="375" y="190">9</text><text x="615" y="80">6</text><text x="625" y="120">7</text><text x="615" y="160">8</text></g>
+<g fill="#04342C"><text x="105" y="120">14</text><text x="150" y="120">13</text><text x="285" y="120">10</text><text x="330" y="120">0</text><text x="375" y="120">1</text><text x="510" y="120">4</text><text x="555" y="120">5</text></g>
+</g>
+<g font-size="13" fill="#2C2C2A">
+<circle cx="56" cy="236" r="7" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.8"/><text x="72" y="240">7 guards cover every vertex</text>
+<rect x="48" y="256" width="16" height="12" rx="3" fill="none" stroke="#888780" stroke-dasharray="3 3"/><text x="72" y="266">2 groups around degree-2 vertices</text>
+<text x="630" y="240" text-anchor="end" font-weight="bold">Conjecture: at least 2 + ⌈11/2⌉ = 8</text>
+<text x="630" y="266" text-anchor="end" font-weight="bold" fill="#0F6E56">Actual: 7</text>
+</g>
+</svg>

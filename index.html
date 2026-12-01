@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Far-Hub Conjecture Is False — Counterexample to Graffiti.pc Conjecture 352</title>
+<meta name="description" content="An 18-vertex tree disproves the Far-Hub Conjecture (Graffiti.pc Conjecture 352), a lower bound on the total domination number of trees from Written on the Wall II. Also disproves conjectures 358 and 359.">
+<meta name="keywords" content="Far-Hub Conjecture, Graffiti.pc conjecture 352, Written on the Wall II, total domination number, tree, counterexample, automated conjecturing">
+<link rel="canonical" href="https://leor7777.github.io/far-hub-conjecture/">
+<meta property="og:title" content="The Far-Hub Conjecture is false">
+<meta property="og:description" content="An 18-vertex tree needs only 7 guards; Graffiti.pc Conjecture 352 says at least 8.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://leor7777.github.io/far-hub-conjecture/">
+<meta property="og:image" content="https://leor7777.github.io/far-hub-conjecture/tree.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle",
+"headline":"The Far-Hub Conjecture is false: a counterexample to Graffiti.pc Conjecture 352",
+"alternativeHeadline":"Counterexamples to Graffiti.pc conjectures 352, 358 and 359 on the total domination number of trees",
+"keywords":["Far-Hub Conjecture","Graffiti.pc","Written on the Wall II","total domination","trees","counterexample"],
+"author":{"@type":"Person","name":"leor7777","url":"https://github.com/leor7777"},
+"datePublished":"2026-12-01",
+"url":"https://leor7777.github.io/far-hub-conjecture/",
+"isBasedOn":"http://cms.dt.uh.edu/faculty/delavinae/research/wowII/"}
+</script>
+<style>
+body{font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1f1d;background:#fafaf7;margin:0}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:30px;line-height:1.25;margin:0 0 8px;font-weight:650}
+h2{font-size:21px;margin:40px 0 8px;font-weight:600}
+.sub{color:#5f5e5a;margin:0 0 28px}
+img{width:100%;height:auto;border:1px solid #e4e2db;border-radius:12px;background:#fff}
+.big{display:flex;gap:16px;margin:24px 0}
+.big div{flex:1;border:1px solid #e4e2db;border-radius:12px;padding:14px 16px;background:#fff}
+.big b{display:block;font-size:34px;line-height:1.1}
+.big span{color:#5f5e5a;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{border-bottom:1px solid #e4e2db;padding:8px 6px;text-align:left;vertical-align:top}
+code,pre{font-family:ui-monospace,Menlo,monospace;font-size:14px}
+pre{background:#fff;border:1px solid #e4e2db;border-radius:8px;padding:12px;overflow-x:auto}
+a{color:#0f6e56}
+.note{color:#5f5e5a;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<h1>The Far-Hub Conjecture is false</h1>
+<p class="sub">A counterexample to Graffiti.pc Conjecture 352 on the total domination number of trees. “Far-Hub Conjecture” is our informal nickname for it.</p>
+
+<img src="tree.svg" alt="An 18-vertex tree in which 7 highlighted vertices form a total dominating set, though Conjecture 352 claims at least 8 are needed">
+
+<div class="big">
+<div><b>8</b><span>guards the conjecture says are needed</span></div>
+<div><b style="color:#0f6e56">7</b><span>guards that actually suffice</span></div>
+</div>
+
+<h2>The idea in plain words</h2>
+<p>Place guards on some vertices of a tree so that every vertex, including each guard, is next to a guard. The fewest guards that work is the tree’s <em>total domination number</em>.</p>
+<p>In 2009 the conjecture-generating program Graffiti.pc proposed that you always need at least (the number of groups formed by the degree-2 vertices and their neighbours) plus half the distance from the busiest vertex to the farthest vertex, rounded up.</p>
+<p>In this tree that is 2 + ⌈11/2⌉ = 8, but 7 guards already cover everything.</p>
+<p>The trick: putting the busiest vertex, the hub, at the far end of a long path makes the formula big. A path is cheap to guard, though: two side-by-side guards cover about four vertices along it.</p>
+
+<h2>The precise statements</h2>
+<p>From E. DeLaViña, <em>Written on the Wall II: Conjectures of Graffiti.pc</em>. Each applies to every tree T on n &gt; 2 vertices.</p>
+<table>
+<tr><th>#</th><th>Conjectured lower bound on γ<sub>t</sub>(T)</th><th>Counterexample</th></tr>
+<tr><td>352</td><td>c(⟨N(D₂) ∪ D₂⟩) + ⌈½·ecc<sub>avg</sub>(M)⌉</td><td>18 vertices: γ<sub>t</sub> = 7, bound 8</td></tr>
+<tr><td>358</td><td>½·ecc(C) + isolated vertices of ⟨S(T)⟩</td><td>19 vertices: γ<sub>t</sub> = 9, bound 9.5</td></tr>
+<tr><td>359</td><td>½·ecc(C) + c(⟨S(T) ∪ L⟩)</td><td>same tree: γ<sub>t</sub> = 9, bound 9.5</td></tr>
+</table>
+<p class="note">Notation:
+D₂ = degree-2 vertices;
+c(⟨X⟩) = number of components induced by X;
+M = maximum-degree vertices;
+C = center;
+S(T) = support vertices;
+L = leaves.</p>
+
+<h2>Check it yourself</h2>
+<p>The tree for #352 has edges 0-1, 1-2, 2-3, 3-4, 4-5, 5-6, 5-7, 5-8, 1-9, 0-10, 10-11, 11-12, 12-13, 13-14, 14-15, 10-16, 0-17. The guards {0, 1, 4, 5, 10, 13, 14} cover every vertex.</p>
+<p>Code and a brute-force verifier: <a href="https://github.com/leor7777/far-hub-conjecture">github.com/leor7777/far-hub-conjecture</a>.</p>
+<pre>python3 verify.py</pre>
+<p>All trees on 3–19 vertices were searched with nauty. Neither conjecture fails on 17 or fewer vertices. The #352 tree is the only 18-vertex counterexample, and the #358/#359 tree is the only one with at most 19 vertices.</p>
+<p class="note">Found with AI-assisted computer search and checked by brute force. Not peer-reviewed. The source list is offline, and its latest archived copy (July 2026) still listed these conjectures as open.</p>
+</main>
+</body>
+</html>
